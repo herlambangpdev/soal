@@ -85,6 +85,57 @@ const BLINK_MESSAGES = [
     { text: "🍉 Ayo selesaikan target 20 soalnya! Kamu pasti bisa! 😤", color: "#9f1239" },
     { text: "🐟 Bikin soal itu amanat! Kalau pusing minum cokelat! 🚀", color: "#1d4ed8" },
     { text: "💻 Error itu wajar, yang nggak wajar itu belum nyumbang 20 soal! Gaskeun! 🧐", color: "#7e22ce" },
+    // 50 PANTUN TAMBAHAN
+    { text: "🍲 Makan soto dicampur bakmi, semangat terus Sensus Ekonomi! 📊", color: "#ef4444" },
+    { text: "🥭 Jalan-jalan ke kota Jambi, mampir sebentar beli manggis. Ayo semangat Sensus Ekonomi, biar data makin presisi! 🌟", color: "#f97316" },
+    { text: "👕 Beli baju warnanya biru, belinya di pasar pagi. Sensus Ekonomi ilmu yang baru, BPS selalu di hati! 💙", color: "#8b5cf6" },
+    { text: "🍳 Masak nasi jadi kerak, ditambah telur dan lalapan. BPS kerja serentak, Sensus Ekonomi jadi harapan! 🚀", color: "#2563eb" },
+    { text: "🍅 Pergi ke pasar beli tomat, pulangnya beli pepaya. Wahai pejuang data yang hebat, Sensus Ekonomi pasti jaya! 💪", color: "#059669" },
+    { text: "🍘 Makan kerupuk bunyinya kress, minum es teh sehabis gerimis. Bikin soal jangan sampai stres, biar hasilnya tetap eksotis! 😆", color: "#dc2626" },
+    { text: "🌴 Pohon kelapa tumbuh di tepi, daunnya melambai ke lautan. Mari sukseskan Sensus Ekonomi, untuk kemajuan masa depan! 🌅", color: "#7c3aed" },
+    { text: "🌹 Bunga mawar bunga melati, harum semerbak di pagi hari. Sensus Ekonomi lekat di hati, demi data yang akurat pasti! 🌺", color: "#d97706" },
+    { text: "☕ Pagi-pagi minum jamu, badannya sehat pikiran cerdas. BPS itu andalanmu, soal Sensus harus yang berkelas! 😎", color: "#0284c7" },
+    { text: "🛠️ Ke toko besi beli kawat, untuk memagar kebun kelapa. Kalau pikiran lagi penat, ngopi dulu jangan lupa! ☕", color: "#16a34a" },
+    { text: "🍢 Beli sate di Madura, bumbunya kacang gurih rasanya. BPS mencatat negara, Sensus Ekonomi kuncinya! 🔑", color: "#b45309" },
+    { text: "🛶 Jalan-jalan ke Samarinda, lihat sungai yang begitu lebar. Pejuang data tidak pernah reda, soal-soal terus tersebar! 🌊", color: "#be185d" },
+    { text: "🐈 Anak kucing lari ke taman, ngejar kupu-kupu warna-warni. BPS tempatnya orang idaman, sukseskan terus Sensus Ekonomi! 🦋", color: "#9f1239" },
+    { text: "👟 Beli sepatu mereknya Bata, dipakai lari ke tengah lapangan. Sensus Ekonomi kumpulan data, untuk bangsa berkemajuan! 🏃", color: "#1d4ed8" },
+    { text: "🕊️ Burung merpati terbang tinggi, hinggap sebentar di atas dahan. Soal Sensus terus dibagi, sebagai wujud pengabdian! 🌍", color: "#7e22ce" },
+    { text: "🥭 Makan mangga manis rasanya, dipetik langsung dari kebun. BPS hebat kinerjanya, data ekonomi siap disusun! 📊", color: "#ef4444" },
+    { text: "🐟 Ikan lele ikan tenggiri, dimasak bumbu kuning menggoda. Bikin soal sambil ngopi, biar idenya makin menyala! 🔥", color: "#f97316" },
+    { text: "☀️ Pagi hari cuaca cerah, embun menetes di pucuk daun. BPS kerja tak kenal lelah, Sensus Ekonomi mari bangun! 🌿", color: "#8b5cf6" },
+    { text: "🚂 Ke Surabaya naik kereta, lewat stasiun Gubeng yang megah. Jangan pernah bosan bikin data, Sensus Ekonomi bawa berkah! 🎁", color: "#2563eb" },
+    { text: "🪁 Main layangan di lapangan luas, ditiup angin terbang melayang. BPS kerjanya sangat cerdas, Sensus Ekonomi selalu gemilang! ✨", color: "#059669" },
+    { text: "🍈 Buah nangka buah durian, rasanya manis aromanya wangi. Sensus Ekonomi butuh keahlian, BPS selalu siap mendampingi! 🤝", color: "#dc2626" },
+    { text: "🍇 Beli duku di pasar Minggu, dapatnya banyak harganya murah. Jangan pernah merasa ragu, Sensus Ekonomi pasti terarah! 🎯", color: "#7c3aed" },
+    { text: "⛵ Berlayar perahu di tengah lautan, diterjang ombak angin menderu. BPS selalu jadi panutan, hadirkan data yang selalu baru! 🌊", color: "#d97706" },
+    { text: "🍲 Makan bubur pakai kecap, ditambah kerupuk makin gurih. Sensus Ekonomi makin mantap, kerja keras tidak akan letih! 💪", color: "#0284c7" },
+    { text: "🌸 Bunga anggrek mekar merona, ditanam di pot warna warni. BPS memang luar biasa, sukseskan terus Sensus Ekonomi! 🏆", color: "#16a34a" },
+    { text: "🌧️ Jalan-jalan ke kota hujan, makan asinan Bogor rasanya pas. BPS selalu jadi rujukan, Sensus Ekonomi jelas berkelas! 📈", color: "#b45309" },
+    { text: "🦌 Ke kebun raya lihat rusa, rusanya jinak lucu sekali. BPS pahlawan data bangsa, Sensus Ekonomi harga mati! 🇮🇩", color: "#be185d" },
+    { text: "🦅 Burung gagak burung kenari, terbang bebas di angkasa raya. Sensus Ekonomi kebanggaan negeri, BPS pasti makin berjaya! 🌟", color: "#9f1239" },
+    { text: "🐟 Masak ikan pari bumbu pedas, dimakan sama nasi hangat. Bikin soal harus yang cerdas, Sensus Ekonomi penuh semangat! 🔥", color: "#1d4ed8" },
+    { text: "🌾 Pak tani pergi ke sawah, menanam padi di pagi hari. BPS kerja bawa berkah, Sensus Ekonomi bangun negeri! 🏙️", color: "#7e22ce" },
+    { text: "🎭 Jalan-jalan ke pulau Bali, lihat tari kecak memukau hati. Sensus Ekonomi jadi bukti, BPS kerja penuh dedikasi! ❤️", color: "#ef4444" },
+    { text: "🔵 Main kelereng di halaman, kelerengnya bulat warna biru. BPS teman sepanjang zaman, Sensus Ekonomi selalu seru! 🎉", color: "#f97316" },
+    { text: "🥞 Beli kue pukis di pasar malam, dimakan hangat enak rasanya. Sensus Ekonomi beri pencerahan, untuk ekonomi yang sejahtera! 💡", color: "#8b5cf6" },
+    { text: "🌳 Pohon beringin daunnya lebat, tempat berteduh di kala siang. Orang BPS memang hebat, Sensus Ekonomi makin gemilang! 🌟", color: "#2563eb" },
+    { text: "🍢 Makan sate padang pedas gila, minumnya es teler segar terasa. Sensus Ekonomi buat negara, BPS pantang putus asa! 🇮🇩", color: "#059669" },
+    { text: "🕊️ Ke pasar burung beli merpati, merpatinya jinak suka menari. Sensus Ekonomi satukan hati, BPS pilar data negeri! 🏛️", color: "#dc2626" },
+    { text: "🚲 Sepeda ontel beroda dua, dikayuh kakek ke tengah kota. BPS selalu siap sedia, Sensus Ekonomi kaya data! 📊", color: "#7c3aed" },
+    { text: "🌼 Bunga kemboja putih bersih, jatuh di atas rumput hijau. BPS kerja tanpa pamrih, Sensus Ekonomi hilangkan galau! 😌", color: "#d97706" },
+    { text: "👗 Beli batik di Beringharjo, coraknya indah harganya murah. Sensus Ekonomi makin jago, BPS bawa data yang cerah! ☀️", color: "#0284c7" },
+    { text: "🥟 Makan pempek Palembang sedap, cukanya pedas bikin ketagihan. Sensus Ekonomi data lengkap, BPS selalu jadi pilihan! 🥇", color: "#16a34a" },
+    { text: "🏛️ Jalan-jalan ke Borobudur, candinya megah penuh sejarah. Sensus Ekonomi tidak pernah tidur, BPS kerja pantang menyerah! 💪", color: "#b45309" },
+    { text: "🦅 Terbang tinggi burung rajawali, menukik tajam mencari mangsa. Sensus Ekonomi bukti peduli, BPS bangun data untuk bangsa! 🇮🇩", color: "#be185d" },
+    { text: "🍜 Makan bakso pakai urat, kuahnya panas pedas nendang. Sensus Ekonomi data akurat, BPS bikin ekonomi berkembang! 📈", color: "#9f1239" },
+    { text: "🎻 Main biola gesek perlahan, suaranya merdu menyayat hati. Sensus Ekonomi beri perubahan, BPS kerja dengan teliti! 🔍", color: "#1d4ed8" },
+    { text: "⛵ Perahu phinisi dari Sulawesi, berlayar jauh ke ujung dunia. Sensus Ekonomi penuh prestasi, BPS maju jaya selamanya! 🌎", color: "#7e22ce" },
+    { text: "🌺 Bunga teratai mekar di kolam, warnanya merah cantik rupawan. Sensus Ekonomi bawa salam, BPS pahlawan pembangunan! 🦸‍♂️", color: "#ef4444" },
+    { text: "🍚 Jalan-jalan ke Bukittinggi, makan nasi kapau enak nian. Sensus Ekonomi selalu di hati, BPS beri kepastian! ✅", color: "#f97316" },
+    { text: "🍰 Ke Medan beli bika Ambon, rasanya manis legit di lidah. Sensus Ekonomi anti bocor, BPS data selalu indah! 💎", color: "#8b5cf6" },
+    { text: "🎆 Lihat kembang api tahun baru, warnanya indah di langit kelam. Sensus Ekonomi semangat baru, BPS terdepan sepanjang zaman! 🚀", color: "#2563eb" },
+    { text: "🥜 Makan ketoprak di pinggir jalan, bumbunya kacang kental menggoda. Sensus Ekonomi jadi andalan, BPS karya nyata tanpa jeda! 🏆", color: "#059669" }
 ];
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -95,7 +146,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const userSelect = document.getElementById('user-select');
     const currentUserName = document.getElementById('current-user-name');
     const logoutBtn = document.getElementById('logout-btn');
-    const logoutWarning = document.getElementById('logout-warning');
     const runningTextBanner = document.getElementById('running-text-banner');
     const blinkTextEl = document.getElementById('blink-text');
 
@@ -140,13 +190,49 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // ====== POPULATE USERS ======
-    const usersArray = RAW_USERS.split('\n').map(u => u.trim()).filter(u => u);
-    usersArray.forEach(user => {
-        const option = document.createElement('option');
-        option.value = user;
-        option.textContent = user;
-        userSelect.appendChild(option);
-    });
+    async function populateUsers() {
+        let progressData = {};
+        try {
+            const response = await fetch('api.php?action=progress');
+            const result = await response.json();
+            if (result.status === 'success') {
+                progressData = result.data;
+            }
+        } catch (e) {
+            console.error("Gagal mengambil progress", e);
+        }
+
+        const usersArray = RAW_USERS.split('\n').map(u => u.trim()).filter(u => u);
+        usersArray.forEach(user => {
+            const option = document.createElement('option');
+            option.value = user;
+            
+            const p = progressData[user] || { sensus_ekonomi: 0, rumah_tangga: 0 };
+            const totalSE = p.sensus_ekonomi || 0;
+            const totalRT = p.rumah_tangga || 0;
+            
+            if (totalSE >= 10 && totalRT >= 10) {
+                // Hijau: udah komplit 10 soal se dan ruta
+                option.style.backgroundColor = '#dcfce7';
+                option.style.color = '#166534';
+                option.textContent = `🟢 ${user} (SE: ${totalSE}, RT: ${totalRT})`;
+            } else if (totalSE > 0 || totalRT > 0) {
+                // Oranye: udah mulai tapi blm selesai
+                option.style.backgroundColor = '#ffedd5';
+                option.style.color = '#9a3412';
+                option.textContent = `🟠 ${user} (SE: ${totalSE}, RT: ${totalRT})`;
+            } else {
+                // Merah: belum sama sekali
+                option.style.backgroundColor = '#fee2e2';
+                option.style.color = '#991b1b';
+                option.textContent = `🔴 ${user} (Belum mulai)`;
+            }
+            
+            userSelect.appendChild(option);
+        });
+    }
+
+    populateUsers();
 
     // ====== AUTH LOGIC ======
     function checkAuth() {
@@ -174,19 +260,41 @@ document.addEventListener('DOMContentLoaded', () => {
         checkAuth();
     });
 
+    // ====== LOGOUT CUSTOM MODAL ======
+    const logoutModal = document.getElementById('logout-modal');
+    const logoutModalText = document.getElementById('logout-modal-text');
+    const logoutCancelBtn = document.getElementById('logout-cancel-btn');
+    const logoutConfirmBtn = document.getElementById('logout-confirm-btn');
+
+    const FUNNY_LOGOUT_MESSAGES = [
+        "Yakin mau pergi? Kalau rindu balik ke aku lagi ya.. 🥺",
+        "Udah capek ya bikin soalnya? Istirahat dulu gih, nanti lanjut lagi! ☕",
+        "Yah kok keluar... Nanti aku kangen lho! 😭",
+        "Beneran mau udahan? Padahal aku masih pengen nemenin kamu ngetik soal. 💻",
+        "Keluar sekarang? Awas nanti kepikiran soal yang belum selesai! 👻"
+    ];
+
     logoutBtn.addEventListener('click', () => {
-        const totalSensek = questionsSensek.length;
-        const totalRumtang = questionsRumtang.length;
-        if (totalSensek < 10 || totalRumtang < 10) {
-            logoutWarning.style.display = 'block';
-            logoutWarning.classList.add('shake');
-            setTimeout(() => logoutWarning.classList.remove('shake'), 600);
-            return;
-        }
+        const randomMsg = FUNNY_LOGOUT_MESSAGES[Math.floor(Math.random() * FUNNY_LOGOUT_MESSAGES.length)];
+        logoutModalText.textContent = randomMsg;
+        logoutModal.classList.add('active');
+    });
+
+    logoutCancelBtn.addEventListener('click', () => {
+        logoutModal.classList.remove('active');
+    });
+
+    logoutConfirmBtn.addEventListener('click', () => {
+        logoutModal.classList.remove('active');
         currentUser = null;
         localStorage.removeItem('lsp_quiz_user');
         stopBlinkText();
         checkAuth();
+    });
+
+    // Close modal when clicking outside
+    logoutModal.addEventListener('click', (e) => {
+        if (e.target === logoutModal) logoutModal.classList.remove('active');
     });
 
     checkAuth();
@@ -244,7 +352,6 @@ document.addEventListener('DOMContentLoaded', () => {
         const bar = document.getElementById('progress-bar-fill');
         if (total >= 20) {
             bar.classList.add('complete');
-            logoutWarning.style.display = 'none';
         } else {
             bar.classList.remove('complete');
         }

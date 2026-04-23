@@ -77,6 +77,9 @@
                         </div>
                     </div>
                 </div>
+                <button id="logout-btn" class="btn-secondary" style="padding: 0.7rem 1.5rem; color: #ef4444; border-color: #fca5a5; background: rgba(254, 226, 226, 0.5); font-weight: 600; border-radius: 12px; transition: all 0.3s;">
+                    Keluar 🚪
+                </button>
             </div>
 
             <!-- Two-Panel Grid -->
@@ -198,22 +201,28 @@
                     </div>
                 </div>
 
-            </div><!-- end dual-panel-grid -->
-
-            <div style="text-align: center; margin-top: 1.5rem; margin-bottom: 2rem;">
-                <div id="logout-warning" class="logout-warning" style="display:none;">
-                    ⚠️ Kamu belum memenuhi kuota 20 soal! Lengkapi dulu sebelum keluar ya! 🙏
-                </div>
-                <button id="logout-btn" class="btn-secondary" style="padding: 0.8rem 2.5rem; color: #ef4444; border-color: #fca5a5; background: rgba(254, 226, 226, 0.5);">
-                    Keluar
-                </button>
-            </div>
+            <!-- end dual-panel-grid -->
         </section>
     </main>
 
     <!-- Blinking Text Banner di Bawah -->
     <div id="running-text-banner" class="blink-container" style="display: none;">
         <div id="blink-text" class="blink-text"></div>
+    </div>
+
+    <!-- Logout Modal -->
+    <div id="logout-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="logout-modal-title">
+        <div class="modal-box" style="max-width: 400px; text-align: center;">
+            <div style="font-size: 3.5rem; margin-bottom: 0.5rem; animation: slideUp 0.5s ease-out;">🥺</div>
+            <h3 id="logout-modal-title" style="font-size: 1.3rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.5rem;">Yakin mau keluar?</h3>
+            <p id="logout-modal-text" style="color: var(--text-secondary); margin-bottom: 2rem; font-size: 1rem; line-height: 1.5;">
+                <!-- dynamic text -->
+            </p>
+            <div style="display: flex; gap: 1rem; justify-content: center;">
+                <button id="logout-cancel-btn" class="btn-secondary" style="padding: 0.7rem 1.5rem; flex: 1; border-radius: 12px;">Batal, mau lanjut</button>
+                <button id="logout-confirm-btn" class="btn-primary" style="padding: 0.7rem 1.5rem; flex: 1; background: var(--error); box-shadow: 0 4px 12px rgba(239,68,68,0.3); border-radius: 12px;">Ya, aku lelah</button>
+            </div>
+        </div>
     </div>
 
     <!-- Edit Modal -->

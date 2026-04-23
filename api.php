@@ -14,6 +14,29 @@ $method = $_SERVER['REQUEST_METHOD'];
 
 switch ($method) {
     case 'GET':
+        // Fetch all user progress if requested
+        if (isset($_GET['action']) && $_GET['action'] === 'progress') {
+            try {
+                $stmt = $pdo->query("SELECT contributor, question_type, COUNT(*) as count FROM lsp_questions GROUP BY contributor, question_type");
+                $results = $stmt->fetchAll(PDO::FETCH_ASSOC);
+                
+                $progress = [];
+                foreach ($results as $row) {
+                    $user = $row['contributor'];
+                    $type = $row['question_type'];
+                    if (!isset($progress[$user])) {
+                        $progress[$user] = ['sensus_ekonomi' => 0, 'rumah_tangga' => 0];
+                    }
+                    $progress[$user][$type] = (int)$row['count'];
+                }
+                
+                echo json_encode(['status' => 'success', 'data' => $progress]);
+            } catch(PDOException $e) {
+                echo json_encode(['status' => 'error', 'message' => $e->getMessage()]);
+            }
+            break;
+        }
+
         // Fetch questions for specific user, optionally filtered by type
         try {
             if (isset($_GET['user']) && !empty($_GET['user'])) {
