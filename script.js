@@ -207,20 +207,22 @@ document.addEventListener('DOMContentLoaded', () => {
             const option = document.createElement('option');
             option.value = user;
             
-            const p = progressData[user] || { sensus_ekonomi: 0, rumah_tangga: 0 };
+            const p = progressData[user] || { sensus_ekonomi: 0, rumah_tangga: 0, avg_quality: 0 };
             const totalSE = p.sensus_ekonomi || 0;
             const totalRT = p.rumah_tangga || 0;
+            const qlt = p.avg_quality || 0;
+            const qltStr = (totalSE + totalRT > 0) ? ` | Kualitas: ${qlt}%` : '';
             
             if (totalSE >= 10 && totalRT >= 10) {
                 // Hijau: udah komplit 10 soal se dan ruta
                 option.style.backgroundColor = '#dcfce7';
                 option.style.color = '#166534';
-                option.textContent = `🟢 ${user} (SE: ${totalSE}, RT: ${totalRT})`;
+                option.textContent = `🟢 ${user} (SE: ${totalSE}, RT: ${totalRT})${qltStr}`;
             } else if (totalSE > 0 || totalRT > 0) {
                 // Oranye: udah mulai tapi blm selesai
                 option.style.backgroundColor = '#ffedd5';
                 option.style.color = '#9a3412';
-                option.textContent = `🟠 ${user} (SE: ${totalSE}, RT: ${totalRT})`;
+                option.textContent = `🟠 ${user} (SE: ${totalSE}, RT: ${totalRT})${qltStr}`;
             } else {
                 // Merah: belum sama sekali
                 option.style.backgroundColor = '#fee2e2';
@@ -233,6 +235,19 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     populateUsers();
+
+    // Setup Quality Link visibility
+    userSelect.addEventListener('change', (e) => {
+        const qContainer = document.getElementById('quality-link-container');
+        const qLink = document.getElementById('quality-link');
+        const selected = e.target.value;
+        if (selected) {
+            qLink.href = `kualitas.php?user=${encodeURIComponent(selected)}`;
+            qContainer.style.display = 'block';
+        } else {
+            qContainer.style.display = 'none';
+        }
+    });
 
     // ====== AUTH LOGIC ======
     function checkAuth() {

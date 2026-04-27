@@ -14,20 +14,53 @@ $method = $_SERVER['REQUEST_METHOD'];
 
 switch ($method) {
     case 'GET':
-        // Fetch all user progress if requested
         if (isset($_GET['action']) && $_GET['action'] === 'progress') {
             try {
-                $stmt = $pdo->query("SELECT contributor, question_type, COUNT(*) as count FROM lsp_questions GROUP BY contributor, question_type");
-                $results = $stmt->fetchAll(PDO::FETCH_ASSOC);
+                $stmt = $pdo->query("SELECT * FROM lsp_questions");
+                $allQuestions = $stmt->fetchAll(PDO::FETCH_ASSOC);
                 
                 $progress = [];
-                foreach ($results as $row) {
-                    $user = $row['contributor'];
-                    $type = $row['question_type'];
+                foreach ($allQuestions as $q) {
+                    $user = $q['contributor'];
+                    $type = $q['question_type'];
                     if (!isset($progress[$user])) {
-                        $progress[$user] = ['sensus_ekonomi' => 0, 'rumah_tangga' => 0];
+                        $progress[$user] = ['sensus_ekonomi' => 0, 'rumah_tangga' => 0, 'quality_sum' => 0, 'total_q' => 0];
                     }
-                    $progress[$user][$type] = (int)$row['count'];
+                    $progress[$user][$type]++;
+                    $progress[$user]['total_q']++;
+                    
+                    // Hitung kualitas soal (Heuristik)
+                    $score = 0;
+                    $qLen = strlen(trim($q['question_text']));
+                    if ($qLen >= 20 && $qLen <= 300) $score += 30;
+                    elseif ($qLen > 0) $score += 15;
+                    
+                    $lastChar = substr(trim($q['question_text']), -1);
+                    if (in_array($lastChar, ['?', ':', '.'])) $score += 20;
+                    else $score += 10;
+                    
+                    $opts = [trim($q['a']), trim($q['b']), trim($q['c']), trim($q['d'])];
+                    $uniqueOpts = array_unique(array_filter($opts));
+                    if (count($uniqueOpts) === 4) $score += 20;
+                    else $score += count($uniqueOpts) * 5;
+                    
+                    $lens = array_map('strlen', $uniqueOpts);
+                    if (count($lens) > 1) {
+                        $avg = array_sum($lens) / count($lens);
+                        $variance = 0;
+                        foreach($lens as $l) $variance += pow($l - $avg, 2);
+                        $sd = sqrt($variance / count($lens));
+                        if ($sd < 15) $score += 30;
+                        elseif ($sd < 30) $score += 20;
+                        else $score += 10;
+                    }
+                    
+                    $progress[$user]['quality_sum'] += $score;
+                }
+                
+                foreach ($progress as $user => &$data) {
+                    $data['avg_quality'] = $data['total_q'] > 0 ? round($data['quality_sum'] / $data['total_q']) : 0;
+                    unset($data['quality_sum']);
                 }
                 
                 echo json_encode(['status' => 'success', 'data' => $progress]);

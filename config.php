@@ -1,8 +1,8 @@
 <?php
-$host   = 'localhost';       // Di shared hosting, gunakan localhost
-$user   = 'root';    // Username MySQL (dengan prefix cPanel)
-$pass   = '';
-$dbName = 'quiz_builder_db'; // Nama DB dengan prefix cPanel (sesuaikan jika berbeda)
+$host   = '10.0.11.161';       // Di shared hosting, gunakan 
+$dbName = 'lspwebbp_db'; // Nama DB dengan prefix cPanel (sesuaikan jika berbeda)
+$user   = 'lspwebbp_hp';    // Username MySQL (dengan prefix cPanel)
+$pass   = '*Hp040391';
 
 try {
     // Langsung connect ke database yang sudah ada di server remote
